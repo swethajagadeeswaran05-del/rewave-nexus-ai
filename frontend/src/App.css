@@ -1,0 +1,399 @@
+#root {
+  min-height: 100vh;
+}
+
+.page-shell {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 7.2%;
+}
+
+.topbar {
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 750;
+  letter-spacing: -0.04em;
+  text-decoration: none;
+}
+
+.brand-mark {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 50% 50% 50% 8px;
+  background: var(--green);
+  color: white;
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.brand-light {
+  color: var(--muted);
+  font-weight: 450;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.status-pill span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #d29b4d;
+}
+
+.hero {
+  min-height: 540px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  position: relative;
+  padding: 54px 0 82px;
+}
+
+.hero-copy {
+  z-index: 1;
+  padding-bottom: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 24px;
+  color: var(--green);
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.16em;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  max-width: 690px;
+  margin-bottom: 24px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(42px, 5.4vw, 74px);
+  font-weight: 400;
+  letter-spacing: -0.055em;
+  line-height: 1.04;
+}
+
+h1 span {
+  color: var(--green);
+  font-style: italic;
+}
+
+.hero-description {
+  max-width: 410px;
+  margin-bottom: 27px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.text-link span {
+  color: var(--green);
+  font-size: 17px;
+}
+
+.hero-art {
+  width: min(100%, 410px);
+  aspect-ratio: 1;
+  justify-self: end;
+  position: relative;
+  overflow: hidden;
+  border-radius: 48% 48% 46% 46%;
+  background: #e8eee4;
+}
+
+.orbit {
+  position: absolute;
+  inset: 12%;
+  border: 1px solid rgba(32, 77, 63, 0.22);
+  border-radius: 50%;
+  transform: rotate(-24deg) scaleX(0.55);
+}
+
+.orbit-two {
+  inset: 4% 18%;
+  transform: rotate(38deg) scaleX(0.62);
+}
+
+.fabric-shape {
+  position: absolute;
+  filter: drop-shadow(0 18px 20px rgba(37, 61, 48, 0.12));
+}
+
+.shape-one {
+  width: 43%;
+  height: 54%;
+  left: 18%;
+  top: 20%;
+  border-radius: 72% 20% 65% 27%;
+  background: #a4b99e;
+  transform: rotate(31deg);
+}
+
+.shape-two {
+  width: 39%;
+  height: 48%;
+  right: 15%;
+  top: 27%;
+  border-radius: 23% 69% 25% 72%;
+  background: #d5a26c;
+  transform: rotate(-28deg);
+}
+
+.shape-three {
+  width: 39%;
+  height: 35%;
+  left: 31%;
+  bottom: 12%;
+  border-radius: 67% 26% 74% 21%;
+  background: #5e8170;
+  transform: rotate(13deg);
+}
+
+.art-note {
+  position: absolute;
+  inset: auto 0 8%;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  color: #355b4b;
+  font-size: 8px;
+  font-weight: 750;
+  letter-spacing: 0.13em;
+}
+
+.hero-index {
+  position: absolute;
+  bottom: 32px;
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: 0.13em;
+}
+
+.hero-index span:first-child {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.index-line {
+  width: 46px;
+  height: 1px;
+  background: var(--line);
+}
+
+.approach {
+  padding: 78px 0 86px;
+  border-top: 1px solid var(--line);
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 36px;
+  margin-bottom: 38px;
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 14px;
+}
+
+h2 {
+  margin-bottom: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(30px, 3.6vw, 46px);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+}
+
+.section-intro {
+  max-width: 315px;
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.capability-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.capability-card {
+  min-height: 230px;
+  position: relative;
+  padding: 25px 26px 35px 0;
+}
+
+.capability-card + .capability-card {
+  padding-left: 26px;
+  border-left: 1px solid var(--line);
+}
+
+.card-number,
+.card-label {
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+}
+
+.card-number {
+  margin-right: 12px;
+  color: var(--green);
+  font-weight: 700;
+}
+
+.card-label {
+  text-transform: uppercase;
+}
+
+.capability-card h3 {
+  margin: 34px 0 10px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 23px;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+}
+
+.capability-card p {
+  max-width: 270px;
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.card-arrow {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  color: var(--green);
+  font-size: 16px;
+}
+
+.footer {
+  min-height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.footer span:first-child {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .page-shell {
+    padding: 0 6%;
+  }
+
+  .hero {
+    min-height: unset;
+    grid-template-columns: 1fr;
+    padding: 67px 0 76px;
+  }
+
+  .hero-copy {
+    padding-bottom: 35px;
+  }
+
+  .hero-art {
+    width: min(82%, 350px);
+    justify-self: center;
+  }
+
+  .section-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .capability-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .capability-card,
+  .capability-card + .capability-card {
+    min-height: 195px;
+    padding: 24px 32px 28px 0;
+    border-left: 0;
+  }
+
+  .capability-card + .capability-card {
+    border-top: 1px solid var(--line);
+  }
+
+  .capability-card h3 {
+    margin-top: 25px;
+  }
+}
+
+@media (max-width: 460px) {
+  .topbar {
+    height: 72px;
+  }
+
+  .status-pill {
+    padding: 7px 9px;
+    font-size: 9px;
+  }
+
+  .footer {
+    align-items: start;
+    flex-direction: column;
+    justify-content: center;
+    gap: 7px;
+    padding: 18px 0;
+  }
+}
