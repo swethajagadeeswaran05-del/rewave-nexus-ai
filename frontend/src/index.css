@@ -1,17 +1,14 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap');
 
 :root {
-  font-family: 'DM Sans', sans-serif;
-  color: #20342d;
-  background: #f8f8f3;
+  font-family: 'DM Sans', Arial, sans-serif;
+  color: #233d30;
+  background: #f8f9f5;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  --ink: #20342d;
-  --green: #2b6650;
-  --muted: #718078;
-  --line: #dfe4dc;
+  --sans: 'DM Sans', Arial, sans-serif;
   --serif: 'DM Serif Display', Georgia, serif;
 }
 
@@ -21,6 +18,7 @@
 
 html {
   min-width: 320px;
+  min-height: 100%;
   scroll-behavior: smooth;
 }
 
@@ -28,14 +26,21 @@ body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
+  font-family: var(--sans);
 }
 
 button,
-a {
-  font: inherit;
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
 }
 
 ::selection {
-  color: white;
-  background: #2b6650;
+  color: #fffdf6;
+  background: #476d50;
 }
